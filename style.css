@@ -1,0 +1,13 @@
+/* Styling by id */
+#blue {
+    width: 40%;
+    background-color: blue;
+    color: white;
+}
+
+/* Styling by class */
+.green {
+    width: 50%;
+    background: green;
+    color: white;
+}
