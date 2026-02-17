@@ -1,0 +1,28 @@
+/* styling externally */
+/* styling externally  by tag*/
+h2 {
+    color: orangered;
+    border: 1px solid black;
+}
+
+/* styling externally by id*/
+#div4 {
+    background-color: aqua;
+}
+
+#div5 {
+    background-color: black;
+    color: white;
+}
+
+#div6 {
+    background-color: gold;
+}
+
+/* styling externally by class*/
+.center1 {
+    border: 2px solid black;
+    color: black;
+    padding: 30px;
+    margin-bottom: 5px;
+}
